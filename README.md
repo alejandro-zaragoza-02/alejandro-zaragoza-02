@@ -1,5 +1,5 @@
 # 💫 About Me:
-Me encuentro estudiando ingeniería multimedia en la UA
+Software engineer with 2+ years of professional experience and a background in multimedia engineering.
 
 
 # 💻 Tech Stack:
